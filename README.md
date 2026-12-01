@@ -4,7 +4,7 @@
 
 **An LLM agent that researches, writes and publishes one blog post a day, with an independent AI editor that fact-checks every statement before anything goes live**
 
-<img src="docs/published-post.gif" alt="A post published by the agent on the A&N Web Services blog" width="880">
+<p><img<img src="docs/published-post.gif" alt="A post published by the agent on the A&N Web Services blog" width="880"></p>
 
 [![Live blog](https://img.shields.io/badge/Live%20blog-anwebservices.blogspot.com-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://anwebservices.blogspot.com/)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-headless-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](#stack)
